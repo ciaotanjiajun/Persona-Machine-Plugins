@@ -1,9 +1,9 @@
-# PersonaPlugins | 机器人的插件包「PersonaMachine 的派生项目」
+# Persona-Plugins | 机器人的插件包「Persona-Machine 的派生项目」
 
 > **AI 制作的项目**：本项目由 AI 编程助手开发与维护。框架是框架、插件是插件，分开维护 | 这里是插件侧。
 >
-> **派生关系**：正本在 PersonaMachine 仓库的 `核心/插件/`，跟着框架一起演进；
-> [ciaotanjiajun/PersonaPlugins](https://github.com/ciaotanjiajun/PersonaPlugins) 是导出的派生仓，方便单看插件、外部安装。
+> **派生关系**：正本在 Persona-Machine 仓库的 `核心/插件/`，跟着框架一起演进；
+> [ciaotanjiajun/Persona-Plugins](https://github.com/ciaotanjiajun/Persona-Plugins) 是导出的派生仓，方便单看插件、外部安装。
 
 ![Python](https://img.shields.io/badge/Python-3.8B-3776AB?logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)
@@ -34,11 +34,11 @@
 
 1. **软链接**「推荐，派生仓这么用」：
    ```
-   ln -s /path/to/PersonaPlugins /path/to/机器/核心/插件
+   ln -s /path/to/Persona-Plugins /path/to/机器/核心/插件
    ```
-2. **配置路径**：`参数配置.yaml` 设 `插件根目录: /path/to/PersonaPlugins`
+2. **配置路径**：`参数配置.yaml` 设 `插件根目录: /path/to/Persona-Plugins`
 
-外部插件「不进本目录」丢 `~/.PersonaPlugins/`，平铺或分类都行；
+外部插件「不进本目录」丢 `~/.persona-plugins/`，平铺或分类都行；
 `参数配置.yaml` 加 `外部插件目录: /你的路径` 可换。改完用「插件」指令热重载「或重启」。
 
 ## 写自己的插件
@@ -61,7 +61,7 @@ class 我的插件(插件):
 
 ## 与主仓的关系
 
-- 依赖 PersonaMachine 的 `核心/框架/`「插件基类、注册、钩子、API 门面」，**不能单独跑**。
+- 依赖 Persona-Machine 的 `核心/框架/`「插件基类、注册、钩子、API 门面」，**不能单独跑**。
 - 主仓升级框架后，把 `核心/插件/` 同步过来「或反过来：在这里改完合回主仓」。
 - 派生仓导出时不含 `__pycache__`、`自定义/` 里的人侧私货。
 
